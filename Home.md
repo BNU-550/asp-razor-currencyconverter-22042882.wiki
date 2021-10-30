@@ -9,10 +9,13 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
+https://github.com/BNU-550/asp-razor-currencyconverter-22042882/tree/master/name_input/Pages  
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+![Name and email entered in their appropriate boxes](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/name_input/Pages/name%20and%20email.png)
 
+![The system accepting the name and registering it](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/name_input/Pages/name%20accept.png)
+
+![The system failing because an invalid email was entered](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/name_input/Pages/email%20fail.png)
 
 ## Task 2 (4 marks)
 
