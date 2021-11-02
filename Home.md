@@ -21,9 +21,15 @@ https://github.com/BNU-550/asp-razor-currencyconverter-22042882/tree/master/name
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+https://github.com/BNU-550/asp-razor-currencyconverter-22042882/tree/master/currency_converter
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![The entire page](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/currency_converter/Pages/mainpage.png)
+
+![The drop down menu working](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/currency_converter/Pages/dropdown.png)
+
+![Pounds being converted to Euros](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/currency_converter/Pages/poundtoeuro.png)
+
+![Euros being converted to Pounds](https://github.com/BNU-550/asp-razor-currencyconverter-22042882/blob/master/currency_converter/Pages/eurotopound.png)
 
 ## Question 3 (2 markS)
 
