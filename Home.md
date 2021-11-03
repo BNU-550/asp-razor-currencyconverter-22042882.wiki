@@ -35,7 +35,8 @@ https://github.com/BNU-550/asp-razor-currencyconverter-22042882/tree/master/curr
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+The server side code is where the source code and the data itself is stored.
+Whereas, the client side code is that the clients and users can see on the actual web browser itself.
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
