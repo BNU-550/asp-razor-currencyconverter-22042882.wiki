@@ -41,7 +41,7 @@ Whereas, the client side code is that the clients and users can see on the actua
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+It is beneficial for a web application to have a database because it makes it a lot easier to search through all of the data that you have collected and easily filter it all down to easily find the information that you or the client wants.
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
