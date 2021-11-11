@@ -46,4 +46,11 @@ It is beneficial for a web application to have a database because it makes it a 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-[INSERT ANSWER HERE]
+ASP.NET web forms and ASP.NET core razor pages are similar in the type of syntax that they use however they are still very different. For example, with ASP.NET web forms you have to show when you want to start writing the code for your server with ‘<%’ and when you’re done writing the code for your server you need to close it again with ‘%>’. However, compared to ASP.NET core razor pages that is a bit awkward. With core razor pages to start writing the code for your server you just have to use an @ symbol and then as soon as you’re done with the code for the server and start writing a server tag with the < symbol it automatically knows that you’re done and so you do not have to tell it. Another advantage for the core razor pages compared to the web forms is that the razor pages’ files are a lot more organised and not just all over the place which is a lot more helpful when all of your files on are on the side and being able to find the one that you need quickly so you can get on with the actual coding is a lot better.
+
+References:
+Stackify ASP.NET Razor Pages vs MVC: How Do Razor Pages Fit in Your Toolbox?
+https://stackify.com/asp-net-razor-pages-vs-mvc/
+
+Stack overflow Asp.Net Webforms Vs Asp.Net WebSite (Razor) Vs Asp.Net MVC
+https://stackoverflow.com/questions/11380607/asp-net-webforms-vs-asp-net-websiterazor-vs-asp-net-mvc
